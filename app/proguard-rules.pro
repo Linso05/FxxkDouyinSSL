@@ -1,0 +1,3 @@
+-keep class com.fxxkdouyinssl.hook.** { *; }
+-keep class com.highcapable.yukihookapi.** { *; }
+-dontwarn com.highcapable.yukihookapi.**
